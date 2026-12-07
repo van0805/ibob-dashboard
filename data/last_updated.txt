@@ -1,3 +1,3 @@
-Last updated: 2026-12-01 20:07:57 UTC
-Rows: 63902
+Last updated: 2026-12-07 11:05:25 UTC
+Rows: 64070
 Source: https://www.immd.gov.hk/opendata/eng/transport/immigration_clearance/statistics_on_daily_passenger_traffic.csv
